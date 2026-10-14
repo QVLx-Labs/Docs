@@ -2,7 +2,9 @@
 title: Creativity Land
 deprecated: false
 hidden: false
-icon: fad fa-shield-heart
+icon: 🎨
+link:
+  new_tab: false
 metadata:
   robots: index
 ---
