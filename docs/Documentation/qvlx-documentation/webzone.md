@@ -2,6 +2,9 @@
 title: WebZone
 deprecated: false
 hidden: false
+icon: far fa-code
+link:
+  new_tab: false
 metadata:
   robots: index
 ---
