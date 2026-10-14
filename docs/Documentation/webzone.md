@@ -1,0 +1,14 @@
+---
+title: WebZone
+deprecated: false
+hidden: false
+metadata:
+  robots: index
+---
+A collection of essential utilities for web developers, featuring:
+
+- **Minifying** - Reduce code size for optimal performance
+- **Beautifying** - Format and enhance code readability
+- **Validating** - Ensure code quality and correctness
+
+These tools support developers worldwide in their important operations and best practices.
