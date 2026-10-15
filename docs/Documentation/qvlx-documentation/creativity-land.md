@@ -1,5 +1,6 @@
 ---
 title: Creativity Land
+excerpt: Free tools for image editing and web design
 deprecated: false
 hidden: false
 icon: 🎨
