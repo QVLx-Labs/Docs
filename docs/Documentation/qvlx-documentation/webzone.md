@@ -1,5 +1,6 @@
 ---
 title: WebZone
+excerpt: Web development utilities for minifying, beautifying, and validating code
 deprecated: false
 hidden: false
 icon: far fa-code
