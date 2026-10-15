@@ -1,16 +1,14 @@
 ---
 title: Getting Started
+excerpt: >-
+  This guide explains how to select tools, process input, manage output, and
+  navigate the WebZone interface.
 deprecated: false
 hidden: false
 icon: far fa-code
 metadata:
   robots: index
 ---
-
-# Getting Started
-
-This guide explains how to select tools, process input, manage output, and navigate the WebZone interface.
-
 ## Requirements
 
 WebZone runs in a browser with JavaScript enabled.
