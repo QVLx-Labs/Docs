@@ -1,5 +1,5 @@
 ---
-title: '# Privacy, Security Considerations, and Troubleshooting'
+title: Privacy, Security Considerations, and Troubleshooting
 excerpt: >-
   Cryptology Monster includes browser-side cryptographic processing and a local
   data-clearing feature.  This page describes the behavior supported by the
@@ -8,6 +8,8 @@ excerpt: >-
 deprecated: false
 hidden: false
 icon: fab fa-optin-monster
+link:
+  new_tab: false
 metadata:
   robots: index
 ---
