@@ -9,7 +9,9 @@ excerpt: >-
   offers tools that work directly in your browser.
 deprecated: false
 hidden: false
-icon: 🛸
+icon: 🎨
+link:
+  new_tab: false
 metadata:
   robots: index
 ---
