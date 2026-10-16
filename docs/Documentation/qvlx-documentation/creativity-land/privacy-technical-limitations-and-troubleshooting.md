@@ -1,5 +1,5 @@
 ---
-title: '# Privacy, Technical Limitations, and Troubleshooting'
+title: Privacy, Technical Limitations, and Troubleshooting
 excerpt: >-
   Creativity Land performs its principal visual-processing operations inside the
   browser.  This guide describes the application's processing model,
@@ -7,6 +7,8 @@ excerpt: >-
 deprecated: false
 hidden: false
 icon: 🎨
+link:
+  new_tab: false
 metadata:
   robots: index
 ---
