@@ -1,5 +1,5 @@
 ---
-title: '# Getting Started and Security Fundamentals'
+title: Getting Started and Security Fundamentals
 excerpt: >-
   Cryptology Monster provides cryptographic tools through a browser-based
   interface.  This guide explains the general workflow and several important
@@ -7,6 +7,8 @@ excerpt: >-
 deprecated: false
 hidden: false
 icon: fab fa-optin-monster
+link:
+  new_tab: false
 metadata:
   robots: index
 ---
