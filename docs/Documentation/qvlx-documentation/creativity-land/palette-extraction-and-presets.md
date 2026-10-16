@@ -1,5 +1,5 @@
 ---
-title: '# Palette Extraction and Presets'
+title: Palette Extraction and Presets
 excerpt: >-
   Creativity Land provides two ways to build color palettes:<br>- Extract colors
   from an uploaded image<br>- Select a palette from the built-in preset
@@ -8,6 +8,8 @@ excerpt: >-
 deprecated: false
 hidden: false
 icon: 🎨
+link:
+  new_tab: false
 metadata:
   robots: index
 ---
