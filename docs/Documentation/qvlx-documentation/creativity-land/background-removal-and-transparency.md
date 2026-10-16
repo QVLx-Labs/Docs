@@ -1,7 +1,7 @@
 ---
 title: Background Removal and Transparency
 excerpt: >-
-  Creativity Land provides two background-editing methods in Studio:  1.
+  Creativity Land provides two background-editing methods in Studio:  <br>1.
   Automatic background removal based on color similarity 2. Removal of a
   specified color using a tolerance setting  Both methods produce transparency
   within an image.
