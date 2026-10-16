@@ -1,8 +1,8 @@
 ---
 title: Palette Extraction and Presets
 excerpt: >-
-  Creativity Land provides two ways to build color palettes:<br>Extract colors
-  from an uploaded image<br>Select a palette from the built-in preset
+  Creativity Land provides two ways to build color palettes:<br>•Extract colors
+  from an uploaded image<br>•Select a palette from the built-in preset
   library<br><br>These tools are useful for branding, user interface design,
   illustration, and visual inspiration.
 deprecated: false
