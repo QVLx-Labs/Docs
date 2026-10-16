@@ -1,8 +1,8 @@
 ---
 title: Image Conversion
 excerpt: >-
-  Creativity Land includes two conversion interfaces:<br>**Convert** — Basic
-  image-format conversion<br>**Convert Images** — Image conversion with
+  Creativity Land includes two conversion interfaces:<br>•**Convert** — Basic
+  image-format conversion<br>•**Convert Images** — Image conversion with
   adjustable output quality<br><br>Both operate using browser-based image
   decoding and Canvas processing.
 deprecated: false
