@@ -5,3 +5,4 @@
 - hashing-hmac-and-string-comparison
 - rsa-ed25519-and-pgp-key-generation
 - pgp-encryption-and-digital-signatures
+- jwt-base64-base32-and-qr-codes
