@@ -1,11 +1,13 @@
 ---
-title: '# Password Generation, Strength, and Entropy'
+title: Password Generation, Strength, and Entropy
 excerpt: >-
   Cryptology Monster includes random and deterministic password generation, a
   basic password strength checker, and a Shannon entropy calculator.
 deprecated: false
 hidden: false
 icon: fab fa-optin-monster
+link:
+  new_tab: false
 metadata:
   robots: index
 ---
