@@ -1,12 +1,9 @@
 ---
-title: Creativity Land
+title: Getting Started and Quick Tools
 excerpt: >-
-  **Create beauty.**  Creativity Land is a browser-based creative toolkit
-  developed by QVLX. It brings image editing, color theory, palette generation,
-  image analysis, visual effects, and design utilities into one application. 
-  Whether you're adjusting photographs, developing website color schemes,
-  preparing images for publication, or exploring visual designs, Creativity Land
-  offers tools that work directly in your browser.
+  Creativity Land provides a tabbed workspace for image editing and visual
+  design.  This guide explains how to navigate the interface and use the Quick
+  Tools panel.
 deprecated: false
 hidden: false
 icon: 🎨
@@ -15,112 +12,148 @@ link:
 metadata:
   robots: index
 ---
-## Features at a Glance
+## Application Requirements
 
-| Tool           | Description                                                                    |
-| -------------- | ------------------------------------------------------------------------------ |
-| Studio Preview | Edit images with adjustments, filters, transformations, and background removal |
-| Color Lab      | Generate color harmonies, adjust palettes, and check text contrast             |
-| Convert        | Convert images between common web formats                                      |
-| Palette        | Extract representative colors from uploaded images                             |
-| Presets        | Explore curated color palettes                                                 |
-| Analyze        | Examine image colors, entropy, transparency, and file details                  |
-| Frames         | Add overlays, recolor frames, and create transparency effects                  |
-| Zoom           | Inspect images using an interactive magnification viewer                       |
-| Convert Images | Export images with adjustable JPEG and WebP quality                            |
-| Gradients      | Create CSS linear, radial, and conic gradients                                 |
-| Quick Tools    | Generate tints, shades, and harmonies without leaving the current tool         |
+Creativity Land requires a browser with JavaScript enabled.
 
-## Getting Started
+The application relies on browser features including:
 
-1. Open Creativity Land in a modern browser.
-2. Choose a tool from the navigation tabs.
-3. Upload an image or supply a color value, depending on the selected tool.
-4. Adjust the available options.
-5. Preview the results.
-6. Copy or download the output where supported.
+- HTML Canvas
+- FileReader
+- Image decoding
+- Clipboard access
+- CSS rendering
+- Modern JavaScript modules
 
-No separate desktop application is required.
+Some functionality may vary according to browser support.
 
-## Image Editing
+## Navigating the Interface
 
-The Studio provides controls for:
+The main navigation provides access to:
 
-- Brightness
-- Contrast
-- Saturation
-- Hue rotation
-- Blur
-- Preset filter adjustments
-- Image rotation and flipping
-- Image resizing
-- Background removal
-- Color-to-transparency conversion
+| Tab            | Purpose                                              |
+| -------------- | ---------------------------------------------------- |
+| Studio Preview | Edit photographs and images                          |
+| Color Lab      | Work with color harmonies and accessibility contrast |
+| Convert        | Perform basic image conversion                       |
+| Palette        | Extract colors from images                           |
+| Presets        | Browse ready-made color palettes                     |
+| Analyze        | Inspect image characteristics                        |
+| Frames         | Apply image overlays                                 |
+| Zoom           | Magnify image details                                |
+| Convert Images | Convert images with quality settings                 |
+| Gradients      | Generate CSS gradients                               |
+| About          | View application information                         |
 
-Edited images can be exported as PNG files.
+The currently selected tool appears in the main workspace.
 
-## Color Design
+On smaller screens, the interface adjusts its layout and navigation behavior.
 
-Creativity Land supports several color harmony systems:
+## Quick Tools
 
-| Harmony             | Description                                            |
-| ------------------- | ------------------------------------------------------ |
-| Analogous           | Colors neighboring one another on the color wheel      |
-| Complementary       | Colors opposite one another                            |
-| Split-Complementary | A base color and two colors neighboring its complement |
-| Triadic             | Three colors spaced around the color wheel             |
-| Tetradic            | Four-color harmony                                     |
-| Monochrome          | Variations of a single hue                             |
+The Quick Tools panel provides frequently used color operations without requiring you to switch tabs.
 
-Color Lab includes additional controls for hue, saturation, brightness, and temperature.
+### Quick Pick — Tints and Shades
 
-## Image Processing
+Enter a HEX color to generate lighter and darker variations.
 
-Creativity Land includes separate tools for:
+**Example base color:**
 
-- Converting image formats
-- Extracting dominant colors
-- Analyzing image characteristics
-- Applying frames and overlays
-- Inspecting fine image details
+```text
+#3B82F6
+```
 
-Most operations use the browser's Canvas API.
+To use Quick Pick:
 
-## Web Design Utilities
+1. Enter a valid HEX color.
+2. Click **Apply**.
+3. Review the generated swatches.
+4. Click a swatch to copy its color.
 
-Developers and designers can use Creativity Land to generate:
+The original color is highlighted.
 
-- CSS gradient declarations
-- Color palettes
-- CSS variables
-- Tailwind-compatible color objects
-- CSV and JSON-style palette data
-- Other palette representations
+The generator creates five lighter variations and five darker variations around the base color.
 
-## Privacy and Processing
+### Generate a Random Color
 
-Creativity Land's supplied application code implements its primary image and color-processing operations locally through browser JavaScript.
+Click **Random** to select a randomly generated HEX color and display its variations.
 
-Images are selected through browser file inputs and processed using Canvas and related APIs.
+## Quick Harmony Generator
 
-The application does not require uploading images to a remote image-processing service for the documented operations.
+The Harmony tool generates related colors using a selected harmony system.
 
-This describes the supplied application implementation rather than a verified audit of hosting, analytics, or other external infrastructure.
+### Usage
 
-## Documentation
+1. Enter a base HEX color.
+2. Select a harmony type.
+3. Review the generated palette.
+4. Click any color swatch to copy its value.
 
-Explore the following guides:
+### Harmony Types
 
-1. Getting Started and Quick Tools
-2. Studio — Image Editing
-3. Background Removal and Transparency
-4. Color Lab
-5. Palette Extraction and Presets
-6. Image Conversion
-7. Image Analysis
-8. Frames and Overlays
-9. Zoom Loupe
-10. Gradient Studio
-11. Privacy and Troubleshooting
+| Type                | Description                                     |
+| ------------------- | ----------------------------------------------- |
+| Analogous           | Neighboring colors                              |
+| Complementary       | Opposing colors                                 |
+| Split-Complementary | A base and two neighboring complementary colors |
+| Triadic             | Three evenly distributed hues                   |
+| Tetradic            | Four-color arrangement                          |
+| Monochrome          | Variations of one hue                           |
 
-> **Tip:** Start with Studio for photo editing, Color Lab for color exploration, or Palette to extract colors from an existing image.
+For low-saturation colors, the generator includes grayscale-oriented handling.
+
+## Quick Export
+
+The Quick Tools panel also contains an Export selector.
+
+| Option                     | Action                                  |
+| -------------------------- | --------------------------------------- |
+| Canvas → PNG               | Export the Studio canvas as PNG         |
+| Canvas → JPG               | Export the Studio canvas as JPEG        |
+| Palette → JSON (clipboard) | Copy the current shared palette as JSON |
+
+### Example Palette JSON
+
+```json
+[
+  "#3B82F6",
+  "#22D3EE",
+  "#10B981"
+]
+```
+
+**Note:** Canvas export uses the Studio canvas. It is not a universal exporter for whichever tab is currently selected.
+
+The shared palette can be updated by multiple color-related tools.
+
+## Keyboard Shortcuts
+
+The Quick Tools panel displays the following shortcuts:
+
+| Key       | Action     |
+| --------- | ---------- |
+| Z         | Undo       |
+| Shift + Z | Redo       |
+| B         | Brightness |
+| C         | Contrast   |
+| S         | Saturation |
+| H         | Hue        |
+
+Shortcut behavior depends on the keyboard handlers implemented in the active editor. The labels alone do not guarantee that every shortcut operates globally.
+
+## Working with Color Swatches
+
+Color swatches generally display HEX values and may also display RGB values.
+
+Clicking a swatch copies its color.
+
+In Color Lab, right-clicking a swatch can select that color as the new base color.
+
+Clipboard access depends on browser permissions.
+
+## Tips
+
+- Use HEX values to maintain consistent colors across tools.
+- Generate several harmony types before selecting a palette.
+- Use Color Lab's contrast checker before applying colors to interface text.
+- Use Studio's dedicated Download button when exporting final edited photographs.
