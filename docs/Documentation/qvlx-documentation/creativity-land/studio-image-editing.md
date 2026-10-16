@@ -1,5 +1,5 @@
 ---
-title: 'Studio: Image Editing'
+title: Image Editing Studio
 excerpt: >-
   The Studio is Creativity Land's primary image-editing workspace.  It provides
   image adjustments, filters, transformations, resizing, history controls, and
