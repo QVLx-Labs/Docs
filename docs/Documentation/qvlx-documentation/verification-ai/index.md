@@ -128,16 +128,4 @@ An IP address can appear on a reputation list without representing an active thr
 
 VerAI should be used as an investigative aid, with results interpreted in context.
 
-## Documentation
-
-Explore the following guides:
-
-1. Getting Started
-2. Website Security Analysis
-3. AI-Assisted Threat Assessment
-4. File Reputation Analysis
-5. Phone and Email Verification
-6. IP Address Intelligence
-7. Privacy, Security, and Troubleshooting
-
-> **Important:** Verification AI provides security intelligence and technical observations, not a guarantee of safety or an exhaustive security audit.
+<br />
