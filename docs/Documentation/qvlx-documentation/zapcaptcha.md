@@ -1,7 +1,7 @@
 ---
 title: ZapCaptcha
 excerpt: >-
-  ZapCaptcha has it's own documentation: 
+  ZapCaptcha has internal documentation: 
   [https://zapcaptcha.com/docs/](https://zapcaptcha.com/docs/
   "https://zapcaptcha.com/docs/")
 deprecated: false
