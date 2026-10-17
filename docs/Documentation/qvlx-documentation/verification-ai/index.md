@@ -1,8 +1,8 @@
 ---
 title: VerAI
 excerpt: >-
-  AI-powered security analysis for websites, files, phone numbers, email
-  addresses, and IPs
+  **Investigate. Analyze. Verify.**<br>AI-powered security analysis for
+  websites, files, phone numbers, email addresses, and IPs
 deprecated: false
 hidden: false
 icon: far fa-microchip-ai
