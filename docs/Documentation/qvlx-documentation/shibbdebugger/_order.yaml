@@ -4,3 +4,4 @@
 - saml-bindings-and-nameid-formats
 - certificates-and-xml-signatures
 - service-provider-configuration-diagnostics
+- clock-synchronization
