@@ -1,5 +1,5 @@
 ---
-title: '# Service Provider Configuration Diagnostics'
+title: Service Provider Configuration Diagnostics
 excerpt: >-
   ShibbDebugger includes three commands focused on Shibboleth Service Provider
   configurations:  - Lint Configuration File - Lint Attribute Map File - Check
