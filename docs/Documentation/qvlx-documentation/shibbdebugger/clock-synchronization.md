@@ -1,5 +1,5 @@
 ---
-title: '# Clock Synchronization'
+title: Clock Synchronization
 excerpt: >-
   ShibbDebugger includes a time synchronization diagnostic intended to identify
   differences between the application's server clock and external UTC time
