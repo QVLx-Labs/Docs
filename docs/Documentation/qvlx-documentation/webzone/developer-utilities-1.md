@@ -1,5 +1,8 @@
 ---
 title: Developer Utilities
+excerpt: >-
+  WebZone includes utilities for UUID generation, color conversion, and text
+  analysis.
 deprecated: false
 hidden: false
 icon: far fa-code
