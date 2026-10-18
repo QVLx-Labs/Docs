@@ -1,15 +1,14 @@
 ---
 title: Getting Started with BadgeMax Pro
+excerpt: >-
+  This guide walks through creating, signing, downloading, and publishing your
+  first BadgeMax Pro badge.
 deprecated: false
 hidden: false
 icon: far fa-shield-check
 metadata:
   robots: index
 ---
-#
-
-This guide walks through creating, signing, downloading, and publishing your first BadgeMax Pro badge.
-
 ## Step 1 — Open the Badge Designer
 
 The main interface contains:
