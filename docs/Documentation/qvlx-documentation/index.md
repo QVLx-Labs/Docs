@@ -13,9 +13,9 @@ Whether you're building, creating, securing, publishing, or experimenting, find 
 
 ***
 
-## 🌐 Web, Writing & Creative Tools
+## Web, Writing & Creative Tools
 
-### WebZone
+### \</> WebZone
 
 Explore WebZone and its available features and capabilities.
 
@@ -33,7 +33,7 @@ Explore creative tools and workflows with Creativity Land.
 
 [**Explore Creativity Land Documentation →**](/docs/creativity-land)
 
-### GIF Ops
+### 📢 GIF Ops
 
 Work with animated GIFs, add captions, customize typography, and export your creations.
 
