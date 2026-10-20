@@ -15,25 +15,25 @@ Whether you're building, creating, securing, publishing, or experimenting, find 
 
 ## Web, Writing & Creative Tools
 
-### \</> WebZone
+### ◈ WebZone
 
 Explore WebZone and its available features and capabilities.
 
 [**Explore WebZone Documentation →**](/docs/webzone)
 
-### 🛸 ETWriter
+### ◈ ETWriter
 
 Discover ETWriter and its writing tools.
 
 [**Explore ETWriter Documentation →**](/docs/etwriter)
 
-### 🎨 Creativity Land
+### ◈ Creativity Land
 
 Explore creative tools and workflows with Creativity Land.
 
 [**Explore Creativity Land Documentation →**](/docs/creativity-land)
 
-### 📢 GIF Ops
+### ◈ GIF Ops
 
 Work with animated GIFs, add captions, customize typography, and export your creations.
 
@@ -41,39 +41,39 @@ Work with animated GIFs, add captions, customize typography, and export your cre
 
 ***
 
-## 🔐 Security, Privacy & Verification
+## Security, Privacy & Verification
 
-### Cryptology Monster
+### ◈ Cryptology Monster
 
 Explore cryptographic tools and related functionality.
 
 [**Explore Cryptology Monster Documentation →**](/docs/cryptology-monster)
 
-### VerAI
+### ◈ VerAI
 
 Discover VerAI and its available capabilities.
 
 [**Explore VerAI Documentation →**](/docs/verai)
 
-### ⚡ ZapCaptcha
+### ◈ ZapCaptcha
 
 Get started with ZapCaptcha and explore its documentation.
 
 [**Explore ZapCaptcha Documentation →**](/docs/zapcaptcha)
 
-### 🦅 ShibbDebugger
+### ◈ ShibbDebugger
 
 Explore SAML metadata, authentication bindings, certificates, XML signatures, service provider diagnostics, and clock synchronization.
 
 [**Explore ShibbDebugger Documentation →**](/docs/shibbdebugger)
 
-### BadgeMax Pro
+### ◈ BadgeMax Pro
 
 Design SVG badges, manage cryptographic keys, create attestations, and explore badge verification and embedding.
 
 [**Explore BadgeMax Pro Documentation →**](/docs/badgemax-pro)
 
-### 🦣 Stegodon
+### ◈ Stegodon
 
 Embed, extract, and analyze hidden payloads in supported media, with documentation covering formats, cryptography, privacy, and limitations.
 
@@ -81,15 +81,15 @@ Embed, extract, and analyze hidden payloads in supported media, with documentati
 
 ***
 
-## 🧰 Productivity & Document Utilities
+## Productivity & Document Utilities
 
-### 🪄 Papercraft
+### ◈ Papercraft
 
 Explore PDF viewing, watermarking, planned PDF tools, and related document workflows.
 
 [**Explore Papercraft Documentation →**](/docs/papercraft)
 
-### 🧮 Radix Quest
+### ◈ Radix Quest
 
 Work with mathematical expressions, number bases, bitwise operations, unit conversions, themes, and calculation history.
 
@@ -97,9 +97,9 @@ Work with mathematical expressions, number bases, bitwise operations, unit conve
 
 ***
 
-## 📢 Advertising & Publishing
+## Advertising & Publishing
 
-### 📢 OK Ads
+### ◈ OK Ads
 
 Learn how to create, customize, position, embed, and manage advertisements, including responsive layouts and scroll-triggered behavior.
 
