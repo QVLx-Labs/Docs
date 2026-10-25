@@ -15,8 +15,6 @@ metadata:
 
 Navigate to:
 
-[https://www.okads.click/](https://www.okads.click/)
-
 The generator includes three main sections:
 
 1. Customize Ad
