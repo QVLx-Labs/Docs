@@ -5,7 +5,7 @@ excerpt: >-
   file-processing utility developed by QVLX.  It combines source-code editing,
   binary inspection, and command-driven text transformations in a single
   interface, with support for local file operations through compatible
-  browsers.<br><br>[https://www.etwriter.com](etwriter.com)
+  browsers.<br><br>[etwriter.com](https://www.etwriter.com)
 deprecated: false
 hidden: false
 icon: 🛸
