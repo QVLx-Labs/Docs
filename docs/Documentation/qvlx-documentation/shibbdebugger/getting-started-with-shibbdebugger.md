@@ -3,10 +3,8 @@ title: Getting Started with ShibbDebugger
 excerpt: >-
   <Callout icon="ℹ️" theme="info">   **Trademark Notice**   
   [Shibboleth®](https://www.shibboleth.net/) is a registered trademark of
-  [Internet2®](https://internet2.edu/). </Callout>ShibbDebugger provides a
-  simple web interface for diagnosing Shibboleth and SAML configuration issues. 
-  This guide explains how to select a command, submit the appropriate input, and
-  interpret the results.
+  [Internet2®](https://internet2.edu/). </Callout>ShibbDebugger -  a simple web
+  interface for diagnosing Shibboleth and SAML configuration issues. 
 deprecated: false
 hidden: false
 icon: 🦅
@@ -14,6 +12,9 @@ metadata:
   robots: index
 ---
 [https://www.shibbdebugger.org](https://www.shibbdebugger.org/)
+
+This guide explains how to select a command, submit the appropriate input, and interpret the results.
+
 ## Requirements
 
 You need:
