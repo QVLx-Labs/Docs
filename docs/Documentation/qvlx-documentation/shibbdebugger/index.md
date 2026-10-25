@@ -1,6 +1,6 @@
 ---
 title: ShibbDebugger
-excerpt: ' <Callout icon="ℹ️" theme="info">   **Trademark Notice**<br>[Shibboleth®](https://www.shibboleth.net/) is a registered trademark of [Internet2®](https://internet2.edu/). </Callout>**Shibboleth and SAML Diagnostics Made Simple.**  ShibbDebugger is a browser-based diagnostic toolkit for inspecting Shibb configurations, SAML metadata, certificates, protocol bindings, and related federation settings.  The application brings together common troubleshooting for SPs, IdPs, and federation administrators.<br><br>[shibbdebugger.org](https://www.shibbdebugger.org)'
+excerpt: ' <Callout icon="ℹ️" theme="info">   **Trademark Notice**<br>[Shibboleth®](https://www.shibboleth.net/) is a registered trademark of [Internet2®](https://internet2.edu/). </Callout>ShibbDebugger is a browser-based diagnostic toolkit for inspecting Shibb configurations, SAML metadata, certificates, protocol bindings, and related federation settings.  The application brings together common troubleshooting for SPs, IdPs, and federation administrators.<br><br>[shibbdebugger.org](https://www.shibbdebugger.org)'
 deprecated: false
 hidden: false
 icon: 🦅
