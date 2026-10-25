@@ -1,6 +1,12 @@
 ---
 title: ShibbDebugger
-excerpt: Debugging tools for Shibboleth deployments
+excerpt: >-
+  **Shibboleth and SAML Diagnostics Made Simple.**  ShibbDebugger is a
+  browser-based diagnostic toolkit developed by QVLX Labs for inspecting
+  Shibboleth configurations, SAML metadata, certificates, protocol bindings, and
+  related federation settings.  The application brings together common
+  troubleshooting operations for Shibboleth Service Providers (SPs), Identity
+  Providers (IdPs), and federation administrators.
 deprecated: false
 hidden: false
 icon: 🦅
