@@ -2,7 +2,7 @@
 title: WebZone
 excerpt: >-
   Web development utilities for minifying, beautifying, and validating
-  code<br><br>[https://www.webzone.dev](https://www.webzone.dev)
+  code<br><br>[webzone.dev](https://www.webzone.dev)
 deprecated: false
 hidden: false
 icon: far fa-code
