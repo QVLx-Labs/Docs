@@ -2,10 +2,9 @@
 title: Radix Quest
 excerpt: >-
   **Private. Precise. Purposeful.** <br>Radix Quest is a browser-based
-  calculator and unit converter developed by QVLX. It combines mathematical
-  expression evaluation, number-base conversion, fixed-width integer operations,
-  bitwise calculations, and physical unit conversions in one interface. 
-  Designed for developers, engineers, students, and everyday users, Radix Quest
+  calculator It combines mathematical expression evaluation, number-base
+  conversion, fixed-width integer operations, bitwise calculations, and physical
+  unit conversions in one interface.  Designed for everyone, Radix Quest
   provides tools for working with numbers without requiring a server-side
   calculation service.
 deprecated: false
