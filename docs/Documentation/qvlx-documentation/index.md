@@ -1,6 +1,8 @@
 ---
 title: QVLx Documentation
-excerpt: Welcome to the official QVLx Product Documentation Hub
+excerpt: >-
+  Welcome to the official QVLx Product Documentation
+  Hub<br><br>[https://www.qvlx.com](qvlx.com)
 deprecated: false
 hidden: false
 icon: fad fa-shield-heart
