@@ -1,6 +1,8 @@
 ---
 title: WebZone
-excerpt: Web development utilities for minifying, beautifying, and validating code
+excerpt: >-
+  Web development utilities for minifying, beautifying, and validating
+  code<br><br>[https://www.webzone.dev](https://www.webzone.dev)
 deprecated: false
 hidden: false
 icon: far fa-code
@@ -9,7 +11,6 @@ link:
 metadata:
   robots: index
 ---
-[https://www.webzone.dev](https://www.webzone.dev)
 # Welcome
 
 WebZone is a browser-based toolkit for developers, designers, and anyone working with web technologies. It combines code optimization, formatting, validation, security checks, data conversion, and testing utilities in a single interface.
