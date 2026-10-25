@@ -13,6 +13,7 @@ icon: 🦅
 metadata:
   robots: index
 ---
+[https://www.shibbdebugger.org](https://www.shibbdebugger.org/)
 ## Requirements
 
 You need:
