@@ -1,13 +1,11 @@
 ---
 title: GIF Ops
 excerpt: >-
-  **Add text to animated GIFs, directly in your browser.**<br>GIF Ops is a
-  browser-based animated GIF editing tool developed by QVLx Labs.  It allows
-  users to upload an animated GIF, customize text overlays on individual frames,
-  preview the animation, and export the edited result as a GIF.  Unlike a static
-  image captioning tool, GIF Ops supports frame-specific text and styling. This
-  makes it possible to change captions, positions, colors, and other typography
-  settings throughout an animation.
+  **Add text to animated GIFs, directly in your browser.**<br>Users can upload
+  an animated GIF, customize text overlays on individual frames, preview the
+  animation, and export the edited result as a GIF.  Unlike a static image
+  captioning tool, GIF Ops supports frame-specific text and
+  styling.[gifops.com](https://www.gifops.com)
 deprecated: false
 hidden: false
 icon: fad fa-circle-play
