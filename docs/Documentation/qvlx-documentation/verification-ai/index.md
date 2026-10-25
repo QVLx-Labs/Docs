@@ -14,7 +14,7 @@ Verification AI, commonly known as **VerAI**, is a web-based cybersecurity analy
 VerAI brings together website security inspection, threat intelligence, file reputation analysis, phone number validation, email domain inspection, and IP address intelligence.
 
 The application combines traditional security checks with AI-assisted website analysis to help users investigate potentially suspicious digital resources.
-
+[https://www.okads.click/](https://www.okads.click/)
 ## Core Capabilities
 
 | Module                 | Description                                                                            |
