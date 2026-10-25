@@ -2,18 +2,17 @@
 title: OK Ads
 excerpt: >-
   **These ads are OK. 👌** <br>OK Ads is a decentralized advertisement
-  generator. It allows website owners, developers, and creators to design
-  customizable promotional advertisements and export self-contained HTML and
-  JavaScript for embedding into websites.  Create an advertisement, customize
-  its appearance and positioning, preview it, and copy the generated code into
-  your website.
+  generator. It allows users to design customizable promotional advertisements
+  and export self-contained HTML and JavaScript for embedding into websites. 
+  Create an advertisement, customize its appearance and positioning, preview it,
+  and copy generated code into your
+  website.<br><br>[okads.click](https://www.okads.click)
 deprecated: false
 hidden: false
 icon: 📢
 metadata:
   robots: index
 ---
-[https://www.okads.click/](https://www.okads.click/)
 ## Features at a Glance
 
 | Category   | Features                                                                       |
