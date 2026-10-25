@@ -5,14 +5,14 @@ excerpt: >-
   developed by QVLX. It provides a convenient environment for viewing PDF
   documents and applying watermarks without requiring a separate desktop
   application.  Papercraft is designed around client-side document processing,
-  giving users a straightforward way to work with PDFs in their browser.
+  giving users a straightforward way to work with PDFs in their
+  browser.<br><br>[papercraft.digital](papercraft.digital)
 deprecated: false
 hidden: false
 icon: 🪄
 metadata:
   robots: index
 ---
-https://papercraft.digital/#/viewer
 ## Features at a Glance
 
 | Feature           | Description                                    | Status      |
