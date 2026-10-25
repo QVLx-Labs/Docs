@@ -1,19 +1,17 @@
 ---
 title: Cryptology Monster
 excerpt: >-
-  Cryptology Monster is a browser-based cryptography and security toolkit
-  developed by QVLX Labs.  It combines password generation, encryption, hashing,
-  digital signatures, key generation, message authentication, encoding, and
-  other cryptographic utilities within a single interface.  The application uses
-  browser cryptography APIs and specialized JavaScript libraries to perform its
-  supported operations.
+  Browser-based cryptography and security toolkit developed by QVLX Labs.  It
+  combines password generation, encryption, hashing, digital signatures, key
+  generation, message authentication, encoding, and other cryptographic
+  utilities within a single interface.
+  [cryptology.monster](https://www.cryptology.monster)
 deprecated: false
 hidden: false
 icon: fab fa-optin-monster
 metadata:
   robots: index
 ---
-[https://www.cryptology.monster](https://www.cryptology.monster)
 ## Features at a Glance
 
 | Category               | Tools                                              |
