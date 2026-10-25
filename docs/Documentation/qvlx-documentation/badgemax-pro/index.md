@@ -3,15 +3,15 @@ title: BadgeMax Pro
 excerpt: >-
   Decentralized, cryptographically verifiable badge creation enabling
   organizations, developers, publishers, and website administrators to create
-  customized SVG badges containing cryptographically signed metadata.  A badge
-  can be distributed as an SVG, embedded on a website, and checked against a
-  published issuer key and assertion record.
+  customized SVG badges containing cryptographically signed
+  metadata.[badgemax.pro](https://www.badgemax.pro) 
 deprecated: false
 hidden: false
 icon: far fa-shield-check
 metadata:
   robots: index
 ---
+A badge can be distributed as an SVG, embedded on a website, and checked against a published issuer key and assertion record.
 ## Features
 
 | Feature                   | Description                                                                       |
