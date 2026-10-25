@@ -6,14 +6,13 @@ excerpt: >-
   conversion, fixed-width integer operations, bitwise calculations, and physical
   unit conversions in one interface.  Designed for everyone, Radix Quest
   provides tools for working with numbers without requiring a server-side
-  calculation service.
+  calculation service.<br><br>[radix.quest](https://www.radix.quest)
 deprecated: false
 hidden: false
 icon: 🧮
 metadata:
   robots: index
 ---
-https://radix.quest/
 ## Features
 
 | Feature               | Description                                              |
