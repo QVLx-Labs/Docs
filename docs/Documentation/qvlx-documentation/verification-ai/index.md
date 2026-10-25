@@ -2,7 +2,8 @@
 title: VerAI
 excerpt: >-
   **Investigate. Analyze. Verify.**<br>AI-powered security analysis for
-  websites, files, phone numbers, email addresses, and IPs
+  websites, files, phone numbers, email addresses, and
+  IPs<br><br>[verai.us](https://www.verai.us)
 deprecated: false
 hidden: false
 icon: far fa-microchip-ai
@@ -13,7 +14,6 @@ Verification AI, commonly known as **VerAI**, is a web-based cybersecurity analy
 
 VerAI brings together website security inspection, threat intelligence, file reputation analysis, phone number validation, email domain inspection, and IP address intelligence.
 
-[https://www.verai.us/](https://www.verai.us)
 ## Core Capabilities
 
 | Module                 | Description                                                                            |
