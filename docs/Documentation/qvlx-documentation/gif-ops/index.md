@@ -5,7 +5,7 @@ excerpt: >-
   an animated GIF, customize text overlays on individual frames, preview the
   animation, and export the edited result as a GIF.  Unlike a static image
   captioning tool, GIF Ops supports frame-specific text and
-  styling.[gifops.com](https://www.gifops.com)
+  styling.<br><br>[gifops.com](https://www.gifops.com)
 deprecated: false
 hidden: false
 icon: fad fa-circle-play
