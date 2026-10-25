@@ -4,7 +4,7 @@ excerpt: >-
   Decentralized, cryptographically verifiable badge creation enabling
   organizations, developers, publishers, and website administrators to create
   customized SVG badges containing cryptographically signed
-  metadata.[badgemax.pro](https://www.badgemax.pro) 
+  metadata.<br><br>[badgemax.pro](https://www.badgemax.pro) 
 deprecated: false
 hidden: false
 icon: far fa-shield-check
