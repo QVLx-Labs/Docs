@@ -12,6 +12,7 @@ metadata:
 Verification AI, commonly known as **VerAI**, is a web-based cybersecurity analysis and verification platform developed by QVLX.
 
 VerAI brings together website security inspection, threat intelligence, file reputation analysis, phone number validation, email domain inspection, and IP address intelligence.
+
 [https://www.verai.us/](https://www.verai.us)
 ## Core Capabilities
 
