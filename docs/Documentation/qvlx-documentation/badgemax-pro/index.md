@@ -1,8 +1,7 @@
 ---
 title: BadgeMax Pro
 excerpt: >-
-  Decentralized, cryptographically verifiable badge creation<br>BadgeMax Pro is
-  a browser-based attested badge designer developed by QVLx Labs.  It enables
+  Decentralized, cryptographically verifiable badge creation enabling
   organizations, developers, publishers, and website administrators to create
   customized SVG badges containing cryptographically signed metadata.  A badge
   can be distributed as an SVG, embedded on a website, and checked against a
