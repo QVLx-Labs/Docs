@@ -2,8 +2,7 @@
 title: ZapCaptcha
 excerpt: >-
   ZapCaptcha has internal documentation: 
-  [https://zapcaptcha.com/docs/](https://zapcaptcha.com/docs/
-  "https://zapcaptcha.com/docs/")
+  [https://radix.quest/](https://radix.quest/)
 deprecated: false
 hidden: false
 icon: ⚡
