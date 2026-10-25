@@ -4,7 +4,8 @@ excerpt: >-
   ETWriter is a browser-based text editor, hexadecimal editor, and bulk
   file-processing utility developed by QVLX.  It combines source-code editing,
   binary inspection, and command-driven text transformations in a single
-  interface, with support for local file operations through compatible browsers.
+  interface, with support for local file operations through compatible
+  browsers.<br><br>[https://www.etwriter.com](etwriter.com)
 deprecated: false
 hidden: false
 icon: 🛸
@@ -13,7 +14,6 @@ link:
 metadata:
   robots: index
 ---
-[https://www.etwriter.com](etwriter.com)
 # Core Features
 
 ETWriter provides three operating modes:
