@@ -10,8 +10,7 @@ metadata:
   robots: index
 ---
 [https://www.webzone.dev](https://www.webzone.dev)
-
-# WebZone
+# Welcome
 
 WebZone is a browser-based toolkit for developers, designers, and anyone working with web technologies. It combines code optimization, formatting, validation, security checks, data conversion, and testing utilities in a single interface.
 
