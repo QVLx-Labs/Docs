@@ -10,6 +10,13 @@ icon: 🦅
 metadata:
   robots: index
 ---
+
+<Callout icon="ℹ️" theme="info">
+  **Trademark Notice**
+
+  [Shibboleth®](https://www.shibboleth.net/) is a registered trademark of [Internet2®](https://internet2.edu/).
+</Callout>
+
 ## Requirements
 
 You need:
