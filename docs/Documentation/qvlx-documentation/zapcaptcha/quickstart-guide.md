@@ -2,7 +2,7 @@
 title: Quickstart Guide
 excerpt: >-
   For full documentation, see ZapCaptcha internal knowledge base: 
-  [https://zapcaptcha.com/docs/](https://zapcaptcha.com/docs/
+  [zapcaptcha.com/docs/](https://zapcaptcha.com/docs/
   "https://zapcaptcha.com/docs/")
 deprecated: false
 hidden: false
