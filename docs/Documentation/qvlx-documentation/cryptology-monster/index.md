@@ -1,10 +1,9 @@
 ---
 title: Cryptology Monster
 excerpt: >-
-  Browser-based cryptography and security toolkit developed by QVLX Labs.  It
-  combines password generation, encryption, hashing, digital signatures, key
-  generation, message authentication, encoding, and other cryptographic
-  utilities within a single
+  Browser-based cryptography and security toolkit that combines password
+  generation, encryption, hashing, digital signatures, key generation, message
+  authentication, encoding, and other cryptographic utilities within a single
   interface.<br><br>[cryptology.monster](https://www.cryptology.monster)
 deprecated: false
 hidden: false
