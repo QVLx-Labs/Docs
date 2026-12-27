@@ -26,6 +26,4 @@ Grayhat does not query vulnerability databases. It does not match components aga
 
 The question it answers is the practical one raised by software supply-chain practice and by work associated with the NC State Secure Computing Institute and S3C2, and by operational SBOM tools such as Dark Sky Technology’s Bulletproof Trust: is the bill usable, and what is missing?
 
-## Next
-
-Continue with [Reference Index](/docs/grayhat-references).
+<br />
