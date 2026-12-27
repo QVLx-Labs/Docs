@@ -28,4 +28,4 @@ Designs are stored in the browser under the key `grayhat-design`. Requirements a
 
 ## Next
 
-Continue with [Architecture Studio](/docs/grayhat-architecture-studio).
+Continue with [Architecture Studio](/docs/architecture-studio).
