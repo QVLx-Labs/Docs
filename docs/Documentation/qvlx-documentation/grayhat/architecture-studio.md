@@ -50,6 +50,4 @@ The posture score is derived from the ratio of enabled dimensions to applicable 
 
 The score describes the model. It is not a measurement of a device.
 
-## Next
-
-Continue with [Working a Design](/docs/grayhat-working-a-design).
+<br />
