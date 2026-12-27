@@ -26,6 +26,4 @@ metadata:
 
 Designs are stored in the browser under the key `grayhat-design`. Requirements are stored under `grayhat-reqs`. Nothing is uploaded. Use the export actions to keep copies outside the browser.
 
-## Next
-
-Continue with [Architecture Studio](/docs/architecture-studio).
+<br />
