@@ -2,7 +2,7 @@
 title: GrayHat
 excerpt: >-
   Design-time security toolkit for embedded systems. 
-  \n\n[grayhat.sh](https://grayhat.sh)
+  <br>[grayhat.sh](https://grayhat.sh)
 deprecated: false
 hidden: false
 icon: 🎩
