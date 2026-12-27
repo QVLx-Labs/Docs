@@ -31,6 +31,4 @@ Click Snapshot before a Harden action or before a review discussion. As you edit
 
 Check Gaps in the dimension panel to show only dimensions that are still off for the selected component. This is the fastest way to see what remains.
 
-## Next
-
-Continue with [The Posture Report](/docs/grayhat-posture-report).
+<br />
