@@ -1,5 +1,5 @@
 ---
-title: '# Architecture Studio'
+title: Architecture Studio
 excerpt: >-
   The Studio opens on a catalog of system templates. Each template is a graph of
   components and the connections between them, with a realistic initial set of
