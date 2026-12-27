@@ -28,6 +28,4 @@ The Export action writes the report as Markdown. The file ends with a line stati
 
 The report describes the model you configured. It is not a measurement of a physical device, a firmware image, or a deployed system. It is not certification evidence.
 
-## Next
-
-Continue with [Requirements and Evidence](/docs/grayhat-requirements).
+<br />
