@@ -33,6 +33,4 @@ Filter by text or by status to focus the list. Delete removes a row. Changes are
 
 The Project export from the Studio includes the current requirements list together with the design.
 
-## Next
-
-Continue with [SBOM Viewer](/docs/grayhat-sbom).
+<br />
